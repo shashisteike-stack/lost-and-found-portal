@@ -1,0 +1,207 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #202b3c;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.navbar h2 {
+    color: #243b64;
+    font-size: 26px;
+}
+
+.navbar h2 span {
+    color: #4778e8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #34445c;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #4778e8;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #243b64, #4778e8);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
+    margin: auto;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    background: #ffbd59;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.items-section,
+.report-section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.items-section h2,
+.report-section h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.items-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.item-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    text-align: left;
+}
+
+.item-card h3 {
+    margin-bottom: 12px;
+    color: #243b64;
+}
+
+.item-card p {
+    margin: 9px 0;
+    color: #64748b;
+}
+
+.item-type {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #e5edff;
+    color: #315ec0;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.report-section form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.report-section input,
+.report-section select,
+.report-section textarea {
+    padding: 15px;
+    border: 1px solid #dce2ec;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.report-section textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.report-section button {
+    padding: 15px;
+    background: #4778e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.report-section button:hover {
+    background: #315ec0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #243b64;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-box input,
+    .search-box button {
+        border-radius: 8px;
+    }
+}
